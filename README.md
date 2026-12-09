@@ -3,11 +3,9 @@
 <h1 align="center">Hi, I'm Saimon Hossain</h1>
 
 <p align="center">
-  <strong>Full-Stack Web Developer</strong> • Next.js • TypeScript • Node.js • PostgreSQL • Docker & AI/RAG
-</p>
-
-<p align="center">
-  <em>Engineering scalable, production-grade web applications, caching architectures, and AI-powered systems.</em>
+  <a href="https://saimon-portfolio.netlify.app/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=600&lines=Full-Stack+Software+Engineer;Next.js+%7C+TypeScript+%7C+Node.js+%7C+PostgreSQL;Building+Scalable+Web+Apps+%26+AI+RAG+Systems" alt="Typing SVG" />
+  </a>
 </p>
 
 <p align="center">
@@ -56,9 +54,9 @@ I am a **Full-Stack Web Developer** experienced in building end-to-end, producti
 | **Frontend** | ![Frontend](https://skillicons.dev/icons?i=html,css,tailwind,js,ts,react,nextjs) |
 | **Backend & ORM** | ![Backend](https://skillicons.dev/icons?i=nodejs,express,prisma,firebase) |
 | **Databases & Cache** | ![Databases](https://skillicons.dev/icons?i=postgresql,mongodb,redis) |
-| **Languages** | ![Languages](https://skillicons.dev/icons?i=ts,js,java,python) |
 | **DevOps & Infra** | ![DevOps](https://skillicons.dev/icons?i=docker,nginx) |
 | **AI Engineering** | ![RAG](https://img.shields.io/badge/RAG_Pipelines-7C3AED?style=for-the-badge&logo=openai&logoColor=white) ![OpenRouter](https://img.shields.io/badge/OpenRouter_API-111827?style=for-the-badge&logoColor=white) |
+| **Languages** | ![Languages](https://skillicons.dev/icons?i=ts,js,java,python) |
 | **Tools & Design** | ![Tools](https://skillicons.dev/icons?i=git,github,vscode,figma,photoshop,illustrator) |
 
 **CS Fundamentals:** `Data Structures & Algorithms` • `OOP` • `DBMS` • `System Design Basics` • `Networking & OS`
