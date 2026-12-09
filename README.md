@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://saimon-portfolio.netlify.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=600&lines=Full-Stack+Software+Engineer;Next.js+%7C+TypeScript+%7C+Node.js+%7C+PostgreSQL;Building+Scalable+Web+Apps+%26+AI+RAG+Systems" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Developer;Next.js+%7C+TypeScript+%7C+Node.js+%7C+PostgreSQL;Building+Scalable+Web+Apps+%26+AI+RAG+Systems" alt="Typing SVG" />
   </a>
 </p>
 
