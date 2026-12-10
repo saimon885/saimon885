@@ -40,10 +40,10 @@ I am a **Full-Stack Web Developer** experienced in building end-to-end, producti
 
 | Project | Description & Engineering Highlights | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **🩸 BloodHive** | Full-stack blood donation & donor-matching platform with search filtering, request tracking, and role-based dashboards. | `React` `Node.js` `Express` `MongoDB` | [Live Demo](#) • [Repo](https://github.com/saimon885) |
-| **🏠 Home Care Services** | Service booking & management platform featuring SSR/SEO optimization, scheduling, and full CRUD workflows. | `Next.js` `React` `Node.js` `MongoDB` | [Live Demo](#) • [Repo](https://github.com/saimon885) |
-| **🐾 PetBond** | Pet adoption & management system enabling pet listings, adoption requests, and approval workflows. | `MongoDB` `Express` `React` `Node.js` | [Live Demo](#) • [Repo](https://github.com/saimon885) |
-| **📱 Apps Store** | Modern responsive app marketplace interface with real-time authentication and dynamic app categorization. | `React` `Firebase` `Tailwind CSS` | [Live Demo](#) • [Repo](https://github.com/saimon885) |
+| **⚡ Load Shedding Management** | Full-stack power distribution and outage management system with hierarchical infrastructure (Power Authority → Zone → Substation → Feeder → Area), role-based access control, scheduled & unexpected outage management, and real-time operational monitoring. | `Next.js` `TypeScript` `Tailwind CSS` `Shadcn UI` `Node.js` `Express` `PostgreSQL` `Prisma` | [Live Demo](https://load-shedding-management-client.vercel.app) [Frontend](https://github.com/saimon885/Load-Shedding-Management-client.git) [Backend](https://github.com/saimon885/Load-Shedding-Management.git) |
+| **🏠 RentNest** | Full-stack rental management platform featuring property listings, advanced search & filtering, role-based dashboards, JWT authentication with HTTP-only cookies, and Stripe payment integration. | `Next.js` `TypeScript` `Tailwind CSS` `Shadcn UI` `Node.js` `Express` `PostgreSQL` `Prisma` `Stripe` | [Live Demo](https://rent-nest-client-nu.vercel.app)  [Frontend](https://github.com/saimon885/RentNest-Frontend-.git) [Backend](https://github.com/saimon885/RentNest-Backend_B7A4.git) |
+| **🩸 BloodHive** | Full-stack blood donation & donor-matching platform with search filtering, request tracking, and role-based dashboards. | `React` `Node.js` `Express` `MongoDB` | [Live Demo](https://blood-donnet.netlify.app) [Repo](https://github.com/saimon885/Blood-Donnet.git) |
+| **🐾 PetBond** | Pet adoption & management system enabling pet listings, adoption requests, and approval workflows. | `MongoDB` `Express` `React` `Node.js` | [Live Demo](https://petbond-project.netlify.app/) [Repo](https://github.com/saimon885/PawMart-Client-Side.git) |
 
 ---
 
